@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>J.A.R.V.I.S. - Assistente Virtual</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/svg+xml" href="download.svg">
+</head>
+<body>
+
+<!-- TELA DE INICIALIZAÇÃO -->
+
+<div id="boot-screen">
+
+    <div class="boot-logo">
+        <div class="boot-ring"></div>
+        <div class="boot-core"></div>
+    </div>
+
+    <h1>J.A.R.V.I.S.</h1>
+
+    <p>JUST A RATHER VERY INTELLIGENT SYSTEM</p>
+
+    <div id="boot-status">
+        Aguardando inicialização...
+    </div>
+
+    <div class="loading-bar">
+        <div id="loading-progress"></div>
+    </div>
+
+    <button id="start-system">
+        INICIALIZAR SISTEMA
+    </button>
+
+</div>
+
+    <header>
+        <h1>J.A.R.V.I.S.</h1>
+        <p>Just A Rather Very Intelligent System</p>
+        <span id="status">Sistema Online</span>
+    </header>
+
+    <main>
+
+<!-- Painel esquerdo -->
+<aside class="panel left-panel">
+
+    <h2>INFORMAÇÕES DO SISTEMA</h2>
+
+    <div class="info">
+        <span>HORÁRIO LOCAL</span>
+        <p id="clock">00:00:00</p>
+    </div>
+
+    <div class="info">
+        <span>DATA ATUAL</span>
+        <p id="date">Carregando...</p>
+    </div>
+
+    <div class="info">
+        <span>PLATAFORMA</span>
+        <p id="platform">Detectando...</p>
+    </div>
+
+    <div class="info">
+        <span>CONEXÃO</span>
+        <p id="connection">Verificando...</p>
+    </div>
+
+    <div class="info">
+        <span>PROCESSADORES LÓGICOS</span>
+        <p id="processor">Detectando...</p>
+    </div>
+
+</aside>
+
+        <div class="reactor">
+            <div class="ring ring-1"></div>
+            <div class="ring ring-2"></div>
+            <div class="ring ring-3"></div>
+            <div class="core"></div>
+        </div>
+
+        <section class="assistant">
+            <p id="response">
+                Olá, senhor. Como posso ajudá-lo?
+            </p>
+
+            <div class="command-box">
+                <input type="text" id="command"
+                    placeholder="Digite um comando...">
+
+                <button id="send">Enviar</button>
+                <button id="microphone">Microfone</button>
+            </div>
+        </section>
+
+<!-- Painel direito -->
+<aside class="panel right-panel">
+
+    <h2>MÓDULOS DO SISTEMA</h2>
+
+    <div class="info">
+        <span>RECONHECIMENTO DE VOZ</span>
+        <p id="voice-module">Verificando...</p>
+    </div>
+
+    <div class="info">
+        <span>SÍNTESE DE VOZ</span>
+        <p id="speech-module">Verificando...</p>
+    </div>
+
+    <div class="info">
+        <span>MEMÓRIA LOCAL</span>
+        <p id="memory-module">Verificando...</p>
+    </div>
+
+    <div class="info">
+        <span>VERSÃO DO SISTEMA</span>
+        <p>J.A.R.V.I.S. 2.0</p>
+    </div>
+
+    <div class="info">
+        <span>STATUS DO NÚCLEO</span>
+        <p class="online">OPERACIONAL</p>
+    </div>
+
+</aside>
+
+    </main>
+
+<!-- MEMÓRIA E HISTÓRICO -->
+
+<section class="memory-container">
+
+    <div class="panel memory-panel">
+
+        <h2>MEMÓRIA DO JARVIS</h2>
+
+        <ul id="notes-list"></ul>
+
+        <button id="clear-notes">
+            Limpar memória
+        </button>
+
+    </div>
+
+    <div class="panel history-panel">
+
+        <h2>HISTÓRICO DE CONVERSAS</h2>
+
+        <div id="history-list"></div>
+
+        <button id="clear-history">
+            Limpar histórico
+        </button>
+
+    </div>
+
+</section>
+
+   
+<footer>
+    <p>J.A.R.V.I.S. | Sistema operacional V2.0</p>
+
+    <p class="developer">
+        Desenvolvido por Fred Henrique Rocha Andrade
+    </p>
+
+    <p class="copyright">
+        Projeto independente inspirado no universo do Homem de Ferro.
+    </p>
+</footer>
+
+
+    <script src="js/script.js"></script>
+</body>
+</html>
